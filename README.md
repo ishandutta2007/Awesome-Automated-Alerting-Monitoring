@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global automated alerting, incident management, and observability market is estimated at **$25B–$35B+ annually** and continues to grow rapidly alongside cloud-native and AI-driven infrastructure. The sector is **moderately fragmented**, featuring dominant full-stack observability incumbents (Datadog, Splunk, Atlassian, New Relic) alongside specialized high-growth challengers (PagerDuty, Incident.io, Better Stack, Monte Carlo) competing on AIOps noise reduction and developer-first workflows.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
