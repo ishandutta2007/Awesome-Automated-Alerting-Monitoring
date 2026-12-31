@@ -1,6 +1,12 @@
 ![Awesome Automated Alerting & Monitoring Ecosystem Banner](assets/banner.svg)
 
-# Awesome Automated Alerting & Monitoring
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚨 Awesome Automated Alerting & Monitoring
 
 **Curated List of Top Automated Alerting, Incident Management & Observability Tools (SaaS & Open-Source)**  
 *Focused on Real-Time Anomaly Detection, Incident Routing, On-Call Management, Alert Deduplication & Automated Remediation*  
@@ -14,17 +20,20 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📋 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global automated alerting, incident management, and observability market is estimated at **$25B–$35B+ annually** and continues to grow rapidly alongside cloud-native and AI-driven infrastructure. The sector is **moderately fragmented**, featuring dominant full-stack observability incumbents (Datadog, Splunk, Atlassian, New Relic) alongside specialized high-growth challengers (PagerDuty, Incident.io, Better Stack, Monte Carlo) competing on AIOps noise reduction and developer-first workflows.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -39,7 +48,7 @@ The global automated alerting, incident management, and observability market is 
 | **[Incident.io](https://incident.io)** | Slack- and Teams-native incident response and on-call management platform automating status updates, post-mortems, and alert escalation workflows. | `$15/user/mo` (Team) | Up to 5 responders, 1 schedule, 1 workflow, 1 status page | `$185M+ valuation` |
 | **[Better Stack](https://betterstack.com)** | All-in-one uptime monitoring, incident management, and log management platform with built-in on-call scheduling, status pages, and Slack/Teams workflows. | `$29/responder/mo` | 10 monitors, 1 status page, 3 GB logs (3-day retention) | `$30M+ est. ARR` |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   High-resolution, zero-configuration open-source infrastructure monitoring agent shipping with hundreds of pre-configured, out-of-the-box health alarms.
@@ -104,7 +113,7 @@ The global automated alerting, incident management, and observability market is 
 - **[OpenSearch Alerting](https://github.com/opensearch-project/alerting)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/alerting?style=social&color=white)](https://github.com/opensearch-project/alerting/stargazers)  
   Native open-source alerting plugin for OpenSearch that runs scheduled monitors against index data and dispatches notifications to webhooks, Slack, or custom channels.
 
-### Additional Strong Open-Source Options
+### ✨ Additional Strong Open-Source Options
 
 - **[Nagios Core](https://github.com/NagiosEnterprises/nagioscore)** [![GitHub stars](https://img.shields.io/github/stars/NagiosEnterprises/nagioscore?style=social&color=white)](https://github.com/NagiosEnterprises/nagioscore/stargazers) for classic plugin-based host, service, and network threshold alerting.
 - **[Bosun](https://github.com/bosun-monitor/bosun)** [![GitHub stars](https://img.shields.io/github/stars/bosun-monitor/bosun?style=social&color=white)](https://github.com/bosun-monitor/bosun/stargazers) for expression-based time-series alerting and alert testing against historical data.
@@ -112,7 +121,7 @@ The global automated alerting, incident management, and observability market is 
 
 **Frameworks for building custom systems**: Combine **Prometheus + Alertmanager** or **OpenTelemetry + SigNoz** with **Keep** (alert correlation), **Grafana OnCall** (escalations), and **Robusta** or **StackStorm** for automated self-healing remediation.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -121,7 +130,7 @@ The global automated alerting, incident management, and observability market is 
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Automated alerting and self-healing remediation scripts can trigger unintended production changes if misconfigured; always test escalation policies and runbooks in staging environments.
@@ -131,4 +140,14 @@ Star the repo if you find it useful!
 
 **Made for SREs, DevOps engineers, platform teams, and open-source developers.**  
 Let's make automated alerting and incident response more open, reliable, and noise-free.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Alerting-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Alerting-Monitoring&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Automated Alerting & Monitoring**! If you found this curated list helpful, please consider giving the repository a **star**, **forking** it for your team, and **sharing** it with fellow SREs and DevOps engineers.
+
+☕ **[Sponsor / Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
 
