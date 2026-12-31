@@ -1,9 +1,9 @@
-# Awesome-Automated-Alerting-Monitoring
+![Awesome Automated Alerting & Monitoring Ecosystem Banner](assets/banner.svg)
 
-# Top Automated Alerting & Monitoring Ecosystem
+# Awesome Automated Alerting & Monitoring
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Real-Time Anomaly Detection, Incident Routing, On-Call Management & Automated Remediation*  
+**Curated List of Top Automated Alerting, Incident Management & Observability Tools (SaaS & Open-Source)**  
+*Focused on Real-Time Anomaly Detection, Incident Routing, On-Call Management, Alert Deduplication & Automated Remediation*  
 **Last updated: December 2026**
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Automated Alerting & Monitoring**. These tools continuously evaluate telemetry metrics, logs, traces, and data pipelines to detect anomalies, suppress alert fatigue, route on-call escalations, and trigger automated incident remediation workflows.
